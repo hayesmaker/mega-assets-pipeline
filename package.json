@@ -1,0 +1,20 @@
+{
+  "name": "mega-node",
+  "version": "1.0.0",
+  "description": "set of node tools and scripts for mega65 asm development",
+  "license": "ISC",
+  "author": "hayesmaker64",
+  "type": "module",
+  "main": "convert.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "bin": {
+    "mega-convert": "convert.js",
+    "mega-examine": "examine.js"
+  },
+  "dependencies": {
+    "minimist": "^1.2.8",
+    "sharp": "^0.34.5"
+  }
+}
